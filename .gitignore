@@ -1,0 +1,12 @@
+# Generated analysis outputs (reproducible via scripts/)
+out/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+*.swp
